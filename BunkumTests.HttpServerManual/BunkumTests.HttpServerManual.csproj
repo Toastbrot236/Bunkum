@@ -9,11 +9,15 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\BunkumTests.HttpServer\BunkumTests.HttpServer.csproj" />
-       <ProjectReference Include="..\Bunkum.Analyzers\Bunkum.Analyzers.csproj">
-           <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
-           <OutputItemType>Analyzer</OutputItemType>
-       </ProjectReference>
-    </ItemGroup>
+        <ProjectReference Include="..\BunkumTests.HttpServer\BunkumTests.HttpServer.csproj" />
+        <ProjectReference Include="..\Bunkum.Analyzers\Bunkum.Analyzers.csproj">
+            <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+            <OutputItemType>Analyzer</OutputItemType>
+        </ProjectReference>
 
+        <PackageReference Include="coverlet.collector" Version="10.1.1">
+          <PrivateAssets>all</PrivateAssets>
+          <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+    </ItemGroup>
 </Project>
