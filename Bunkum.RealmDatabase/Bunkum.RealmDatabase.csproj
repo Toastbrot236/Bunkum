@@ -26,14 +26,8 @@
         <None Include="README.md" Pack="true" PackagePath="\" />
     </ItemGroup>
 
-    <Target DependsOnTargets="ResolveReferences" Name="CopyProjectReferencesToPackage">
-        <ItemGroup>
-            <BuildOutputInPackage Include="@(ReferenceCopyLocalPaths-&gt;WithMetadataValue('ReferenceSourceTarget', 'ProjectReference'))" />
-        </ItemGroup>
-    </Target>
-
     <ItemGroup>
-      <PackageReference Include="Realm" Version="20.0.0" />
+      <PackageReference Include="Realm" Version="20.1.0" />
     </ItemGroup>
 
     <ItemGroup>
